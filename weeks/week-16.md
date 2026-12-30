@@ -33,15 +33,15 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
-（uploading...）
+![圖片說明]({{ '/assets/images/w16-01.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-02.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-03.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-04.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-05.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-06.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-07.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w16-08.jpg' | relative_url }})
 
-建議包含：
-
-1. 作品全景
-2. 關鍵細節
-3. 作品與身體／場域的關係
-4. 實際運作或觀眾經驗
-5. 影片、聲音或互動版本連結
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
