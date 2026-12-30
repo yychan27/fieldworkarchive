@@ -14,6 +14,7 @@ permalink: /weeks/week-12/
 這週因為請假的關係，沒有參與課堂，因此主要以這週的讀物及電影作為延伸思考，包括 Ursula K. Le Guin 的《The Carrier Bag Theory of Fiction》、姜峯楠的《你一生的故事》，以及由小說改編的電影《Arrival》。三者都讓我重新思考傳統的敘事方式，以及時間與敘事之間的關係。
 
 另外我們更新了上週做的戀愛時鐘，美化+把圖文整合進去，感覺加了doodle跟內心對話後整個時鐘都有種被粉紅泡泡攏照的感覺。
+![圖片說明]({{ '/assets/images/w12-08.jpg' | relative_url }})
 
 
 
