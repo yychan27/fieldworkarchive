@@ -33,8 +33,8 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
-![圖片說明]({{ '/assets/images/w16-01.jpg' | relative_url }})
-![圖片說明]({{ '/assets/images/w16-02.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w12-001.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w12-002.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/w16-03.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/w16-04.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/w16-05.jpg' | relative_url }})
