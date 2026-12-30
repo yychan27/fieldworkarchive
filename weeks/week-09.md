@@ -9,9 +9,10 @@ permalink: /weeks/week-09/
 
 > 你設計了什麼新的感知或行動能力，使你能以不同方式進入一個場域？
 
+
 ## WORK｜作品基本資料
 
-* **作品名稱：*** 《痕跡轉移收集實驗》（還沒想好名字）
+* **作品名稱：*** 《痕跡轉移實驗》?（還沒想好名字）
 * **介入場域：*** 皮膚記憶符號化，身體記憶
 * **作品形式：*** 攝影記錄，影片？（不確定），實體果皮樣本，混合媒材
 * **測試日期與時間：**第8週至期中發表前 依材料分別持續觀察約3-5天
@@ -26,7 +27,10 @@ permalink: /weeks/week-09/
 
 ## PROTOTYPE｜原型
 
-（uploading...）
+> ![圖片說明]({{ '/assets/images/week9_01.jpg' | relative_url }})
+> ![圖片說明]({{ '/assets/images/week9_02.jpg' | relative_url }})
+> ![圖片說明]({{ '/assets/images/week9_03.jpg' | relative_url }})
+> ![圖片說明]({{ '/assets/images/week9_04.jpg' | relative_url }})
 
 ## FIELD TEST｜一次具體測試
 
