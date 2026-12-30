@@ -11,7 +11,9 @@ permalink: /weeks/week-15/
 
 ## TRACE｜痕跡
 
-放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
+![圖片說明]({{ '/assets/images/w15-01.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w15-02.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w15-03.jpg' | relative_url }})
 
 ## FRICTION｜摩擦
 
@@ -24,6 +26,9 @@ permalink: /weeks/week-15/
 我覺得老師之前分享的藝術家 John Yuyi 的作品，滿適合拿來作為《皮相》未來發展的參考。他把自己的生活化為符號做成紋身貼紙轉印到皮膚上。感覺我一開始從大家身上收集來的痕跡，或許也不一定要像一開始設想的那樣只留在香蕉皮上，也可以從更多方向做發展，甚至把痕跡轉移到其他物件/人身上，或者用別的方式做成非永久的刺青（比如日曬？）
 
 另外我也找到一位韓國刺青師 @limhanbee。她有一系列刺青模仿了皮膚瘀青時的顏色，乍看之下很難分辨那個人是撞到了還是剛去刺了青，感覺能得到一個一輩子不會消退的瘀青滿有趣的，而且看起來這種風格也深受年輕人的喜歡，算是很另類又小眾的刺青，同時也在挑戰傳統刺青的類型定義。
+![圖片說明]({{ '/assets/images/w15-04.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w15-05.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/w15-06.jpg' | relative_url }})
 
 
 ## NEXT MOVE｜下一步
