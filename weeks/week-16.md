@@ -64,7 +64,11 @@ permalink: /weeks/week-16/
 ## CREDITS｜協作者與來源
 
 創作、製作及現場表演： 作者本人
+
 創作指導： 感謝徐老師於創作過程中的討論與指導
+
 拍攝場域提供： 老K青果行
+
 身體痕跡與故事提供： Jovi Lam, Sandy, Lynn Lay, Zoe Yu, Finger Wong, Yeva Chan, Elvis Feng, Sunny Wu
+
 作品中的身體痕跡皆以匿名方式呈現，不標示個別痕跡與提供者之間的對應關係。文末致謝僅列出另行同意公開署名的參與者，並依照各自的意願使用本名或暱稱。
